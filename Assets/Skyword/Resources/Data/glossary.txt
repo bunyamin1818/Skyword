@@ -1,0 +1,386 @@
+trBAL|Arıların çiçek özünden yaptığı tatlı besin.
+trKUM|Kayaların ufalanmasıyla oluşan çok küçük taneler.
+trGÜL|Genellikle dikenli dalları olan, kokulu bir çiçek.
+trKUŞ|Tüyleri, gagası ve kanatları olan omurgalı hayvan.
+trKAPI|Bir yere girip çıkmayı sağlayan açılır kapanır bölüm.
+trTAŞ|Doğada bulunan sert kaya parçası.
+trÇİÇEK|Bir bitkinin tohum oluşmasını sağlayan, çoğu zaman renkli bölümü.
+trDAL|Ağaç gövdesinden ayrılan odunsu uzantı.
+trELMA|İnce kabuklu, sulu ve çekirdekli bir meyve.
+trTOP|Oyunlarda kullanılan, genellikle yuvarlak nesne.
+trKASA|Eşya veya para saklanan sağlam kutu.
+trKAR|Bulutlardan buz kristalleri hâlinde düşen yağış.
+trAĞAÇ|Odunsu bir gövdesi ve dalları olan uzun ömürlü bitki.
+trDAĞ|Çevresinden belirgin biçimde yükselen büyük yer şekli.
+trMASA|Üzerinde çalışmaya veya yemek yemeye yarayan mobilya.
+trKEDİ|Bıyıklı ve çevik, küçük evcil bir memeli.
+trDERE|Küçük akarsu.
+trKÖY|Nüfusu az, kırsal yerleşim yeri.
+trYUVA|Hayvanların barındığı ve yavrularını büyüttüğü yer.
+trKALE|Savunma amacıyla yapılan, kalın duvarlarla çevrili yapı.
+trDEVE|Sırtında bir veya iki hörgüç bulunan memeli.
+trKAYA|Büyük ve sert taş kütlesi.
+trVAHA|Çölde suyun bulunduğu, bitkilerin yetişebildiği alan.
+trHAVA|Dünyayı çevreleyen gaz karışımı.
+trALTIN|Sarı renkli, değerli ve kolay işlenebilen metal.
+trKUTU|İçine eşya konulan, çoğu zaman kapaklı kap.
+trGÜNEŞ|Dünya’ya ışık ve ısı veren yıldız.
+trROTA|Yolculukta izlenecek yol.
+trÇADIR|Direklerle kurulan taşınabilir barınak.
+trATEŞ|Yanma sırasında ortaya çıkan ısı ve ışık.
+trHURMA|Hurma ağacının tatlı, çekirdekli meyvesi.
+trKAVUN|Kalın kabuklu, sulu ve hoş kokulu yaz meyvesi.
+trSARAY|Hükümdarların yaşadığı büyük ve görkemli yapı.
+trKULE|Yüksekliği eninden çok daha fazla olan yapı.
+trLAMBA|Çevresini aydınlatan araç.
+trFENER|Işığı belirli bir yöne veren aydınlatma aracı.
+trASLAN|Erkeğinin yelesiyle tanındığı büyük kedi türü.
+trTİLKİ|Sivri burunlu, gür kuyruklu bir memeli.
+trSICAK|Isısı yüksek olan.
+trDENİZ|Karalar arasındaki geniş tuzlu su kütlesi.
+trSOĞUK|Isısı düşük olan.
+trBULUT|Havada asılı su damlacıkları veya buz kristalleri topluluğu.
+trBUZUL|Karın yıllarca birikerek oluşturduğu, yavaş hareket eden buz kütlesi.
+trZİRVE|Bir dağın en yüksek noktası.
+trKAZAK|Üst bedene giyilen, kollu örme giysi.
+trŞAPKA|Başı örtmek veya korumak için giyilen aksesuar.
+trORMAN|Çok sayıda ağacın birlikte yetiştiği geniş doğal alan.
+trGEYİK|Genellikle erkeklerinde dallı boynuzlar bulunan otçul memeli.
+trKAHVE|Kavrulmuş kahve çekirdekleriyle hazırlanan içecek.
+trEKMEK|Genellikle un, su ve mayayla yapılan temel besin.
+trNEHİR|Geniş bir yatakta akan büyük akarsu.
+trDALGA|Suyun yüzeyinde ilerleyen kabarıp alçalma hareketi.
+trSABAH|Günün ilk saatleri.
+trAKŞAM|Güneşin batışıyla başlayan zaman dilimi.
+trYILDIZ|Kendi ışığını üreten gök cismi.
+trRÜZGAR|Havanın bir yerden başka bir yere doğru hareketi.
+trKÖPRÜ|İki yakayı veya bir engelin iki tarafını birleştiren yapı.
+trYAĞMUR|Bulutlardan su damlaları biçiminde düşen yağış.
+trKARTAL|Keskin gözlü, güçlü pençeli büyük yırtıcı kuş.
+trELMAS|Saf karbonun çok sert ve değerli kristal biçimi.
+trZÜMRÜT|Yeşil renkli değerli taş.
+trMAĞARA|Yer altında veya bir kaya içinde oluşan doğal boşluk.
+trHAZİNE|Biriktirilmiş değerli eşya veya para.
+trSANDIK|İçinde eşya saklanan büyük kapaklı kutu.
+trGÜMÜŞ|Parlak beyaz renkli değerli metal.
+trPARLAK|Işığı güçlü biçimde yansıtan veya ışık saçan.
+trHİKAYE|Gerçek ya da düş ürünü olayları anlatan kısa anlatı.
+trKİTAP|Bir araya getirilmiş yazılı veya resimli sayfalar bütünü.
+trPUSULA|Yön bulmayı sağlayan araç.
+trHARİTA|Bir yeri belirli ölçekte gösteren çizim.
+trKANYON|Akarsuyun açtığı, dik yamaçlı derin vadi.
+trŞELALE|Yüksekten dökülen akarsu.
+trKRİSTAL|Tanecikleri düzenli biçimde dizilmiş katı madde.
+trSÜRPRİZ|Beklenmedik olay veya armağan.
+trHEDİYE|Birini sevindirmek için verilen şey.
+trMACERA|Heyecan verici, sıra dışı serüven.
+trGÖKYÜZÜ|Yukarı baktığımızda gördüğümüz geniş boşluk.
+trPERVANE|Döndükçe hava veya suyu iten kanatlı düzenek.
+trYELKEN|Rüzgârın gücüyle tekneyi ilerleten geniş bez.
+trGEZEGEN|Bir yıldızın çevresinde dolanan büyük gök cismi.
+trKAPTAN|Bir gemiyi yöneten kişi.
+trOKYANUS|Kıtalar arasındaki çok geniş tuzlu su kütlesi.
+trKELEBEK|Kanatları ince pullarla kaplı bir böcek.
+trPAPATYA|Çoğunlukla sarı ortalı ve beyaz yapraklı kır çiçeği.
+trARKADAŞ|Birlikte vakit geçirilen, yakınlık duyulan kişi.
+trDOSTLUK|İnsanlar arasındaki güven ve sevgi bağı.
+trHEYECAN|Güçlü bir duygu sonucu oluşan coşku.
+trCESARET|Korkuya rağmen harekete geçebilme gücü.
+trFIRTINA|Çok güçlü rüzgârla ortaya çıkan hava olayı.
+trŞİMŞEK|Bulutlardaki elektrik boşalmasıyla oluşan ışık.
+trPENCERE|İçeri ışık ve hava girmesini sağlayan duvar açıklığı.
+trMANZARA|Bir yerden bakıldığında görülen çevre.
+trYOLCULUK|Bir yerden başka bir yere gitme süreci.
+enCAT|A small domestic animal with whiskers and claws.
+enSUN|The star that gives Earth light and warmth.
+enSKY|The space we see above us.
+enDOG|A domestic animal that barks.
+enGOLD|A valuable yellow metal.
+enHOUSE|A building where people live.
+enMOON|The natural satellite that orbits Earth.
+enHOME|The place where someone lives.
+enFISH|An animal that lives in water and breathes through gills.
+enSHIP|A large vessel that travels on water.
+enBIRD|An animal with feathers, wings and a beak.
+enWIND|Air moving from one place to another.
+enBOOK|A collection of pages bound together.
+enCAKE|A sweet baked food.
+enRAIN|Drops of water falling from clouds.
+enSTAR|A luminous ball of hot gas in space.
+enTREE|A tall plant with a woody trunk.
+enSAND|Tiny grains of rock.
+enPALM|The inner surface of the hand.
+enWARM|Pleasantly hot.
+enDUNE|A hill of sand shaped by wind.
+enHEAT|Energy that passes from a hotter object to a cooler one.
+enROCK|A hard mass of natural mineral material.
+enROAD|A way for vehicles to travel between places.
+enFIRE|Heat and light produced by burning.
+enCAMP|A place where people stay in tents.
+enOASIS|A place in a desert where water and plants are found.
+enLAMP|A device that produces light.
+enTENT|A portable shelter made of fabric.
+enLIGHT|The energy that makes things visible.
+enFLAME|The glowing part of a fire.
+enLION|A large wild cat whose males often have a mane.
+enCAMEL|A mammal with one or two humps.
+enCOAST|Land beside the sea.
+enBEACH|A strip of sand or stones along water.
+enSNOW|Ice crystals falling from clouds.
+enFROST|A thin layer of ice on a cold surface.
+enPEAK|The top of a mountain.
+enCHILL|A feeling of cold.
+enSCARF|A long piece of fabric worn around the neck.
+enCLOUD|A mass of tiny drops or ice crystals in the air.
+enTRAIL|A path through the countryside.
+enLODGE|A small house or cabin.
+enBREAD|Food baked from dough.
+enCREAM|The rich, fatty part of milk.
+enRIVER|A large natural stream of water.
+enSTORM|Severe weather with strong wind or heavy rain.
+enNIGHT|The time between sunset and sunrise.
+enDREAM|Images and thoughts experienced during sleep.
+enWINTER|The coldest season of the year.
+enBRIDGE|A structure built across an obstacle.
+enSNOWY|Covered in snow.
+enSUMMIT|The highest point of a mountain.
+enEAGLE|A large bird of prey with powerful claws.
+enJEWEL|A precious stone.
+enSHINE|To give off or reflect light.
+enCAVERN|A large cave.
+enTORCH|A portable source of light.
+enSILVER|A valuable pale, shiny metal.
+enCHEST|A large box with a lid.
+enBRIGHT|Giving off a lot of light.
+enSPARK|A tiny glowing particle.
+enLEGEND|An old story passed down over time.
+enSTORY|An account of real or invented events.
+enCOMPASS|An instrument for finding directions.
+enQUEST|A journey in search of something.
+enCANYON|A deep valley with steep sides.
+enSTREAM|A small body of flowing water.
+enCRYSTAL|A solid with a regular internal pattern.
+enCROWN|A royal headpiece.
+enMYSTERY|Something that has no clear explanation.
+enMAGIC|The power to make extraordinary things happen in stories.
+enDIAMOND|A very hard crystal made of carbon.
+enWONDER|A feeling of amazement.
+enSKYWARD|Towards the sky.
+enAIRSHIP|A powered aircraft lifted by a lighter gas.
+enISLAND|Land surrounded by water.
+enCAPTAIN|The person in charge of a ship.
+enPLANET|A large body that orbits a star.
+enHORIZON|The line where the sky appears to meet the land.
+enBREEZE|A gentle wind.
+enRAINBOW|An arc of colours seen when light passes through water droplets.
+enMEADOW|An open field of grass and flowers.
+enCOURAGE|The ability to act despite fear.
+enFRIEND|Someone you like and trust.
+enJOURNEY|Travel from one place to another.
+enVOYAGE|A long journey, often by sea.
+enTHUNDER|The loud sound that follows lightning.
+enGALAXY|A vast group of stars held together by gravity.
+enSUNRISE|The moment the sun appears above the horizon.
+enHARBOR|A sheltered area where ships can anchor.
+enTREASURE|A collection of valuable objects.
+enSTARWAY|An imagined path through the stars.
+trORMANCI|Ormanı koruyan ve bakımını yapan kişi.
+trTOHUM|Yeni bir bitkiye dönüşebilen tane.
+trYAPRAK|Bitkinin ışık alan, çoğunlukla yeşil bölümü.
+trÇINAR|Geniş yapraklı, uzun ömürlü bir ağaç.
+trMEŞE|Palamut veren bir ağaç.
+trFİDAN|Henüz büyümekte olan genç ağaç.
+trKİRAZ|Yaz başında olgunlaşan küçük, çekirdekli meyve.
+trBADEM|Sert kabuklu bir yemiş ve onu veren ağaç.
+trCEVİZ|Sert kabuklu, kıvrımlı içi olan yemiş.
+trFINDIK|Küçük, yuvarlak, sert kabuklu yemiş.
+trTAVŞAN|Uzun kulaklı, sıçrayarak ilerleyen memeli.
+trSİNCAP|Ağaçlara tırmanan, gür kuyruklu kemirgen.
+trKİRPİ|Sırtı dikenlerle kaplı küçük memeli.
+trPANDA|Bambuyla beslenen siyah beyaz ayı.
+trSERÇE|Yerleşim yerlerinde sık görülen küçük kuş.
+trBAYKUŞ|Çoğu türü geceleri avlanan yırtıcı kuş.
+trLEYLEK|Uzun bacaklı, uzun gagalı göçmen kuş.
+trMARTI|Kıyılarda sık rastlanan deniz kuşu.
+trBÜLBÜL|Güzel ötüşüyle bilinen küçük kuş.
+trKANAT|Kuşların ve böceklerin uçmasını sağlayan organ.
+trLİMAN|Gemilerin güvenle sığınabildiği yer.
+trİSKELE|Teknelere binmek için kıyıdan uzanan yapı.
+trKÜREK|Kayığı suda ilerletmeye yarayan araç.
+trÇAPA|Gemiyi yerinde tutan ağır demir.
+trDÜMEN|Bir taşıta yön vermeyi sağlayan düzenek.
+trGÜVERTE|Geminin açık ya da kapalı yatay katı.
+trTEKNE|Su üzerinde yol alan küçük taşıt.
+trVAPUR|Yolcu veya yük taşıyan gemi.
+trBALIK|Suda yaşayan, solungaçlarıyla soluyan omurgalı.
+trYUNUS|Sürü hâlinde yaşayan, zeki deniz memelisi.
+trBALİNA|Denizde yaşayan iri memeli.
+trMERCAN|Küçük deniz canlılarının oluşturduğu renkli yapı.
+trİNCİ|Bazı yumuşakçaların içinde oluşan parlak tane.
+trKABUK|Bir canlının ya da meyvenin koruyucu dış bölümü.
+trYOSUN|Nemli yerlerde veya suda yetişen basit yapılı canlı.
+trKUMSAL|Kıyının kumlarla örtülü bölümü.
+trADALET|Herkesin hakkını gözetme ilkesi.
+trUMUT|İyi bir şey olacağına duyulan inanç.
+trSEVİNÇ|Güzel bir olaydan duyulan mutluluk.
+trNEŞE|İçten gelen sevinç ve canlılık.
+trBULMACA|Düşünerek çözülmesi gereken oyun veya soru.
+trCEVAP|Bir soruya verilen karşılık.
+trKALEM|Yazı yazmaya veya çizim yapmaya yarayan araç.
+trDEFTER|Yazı yazmak için bir araya getirilmiş yapraklar.
+trSAYFA|Bir kitap yaprağının tek yüzü.
+trROMAN|Kişileri ve olayları anlatan uzun kurmaca eser.
+trMASAL|Olağanüstü olayları anlatan geleneksel öykü.
+trŞİİR|Duygu ve düşünceleri dizelerle anlatan edebî eser.
+trMÜZİK|Sesleri ritim ve ezgiyle düzenleme sanatı.
+trKEMAN|Yayla çalınan dört telli çalgı.
+trDAVUL|Gerilmiş deriye vurularak çalınan çalgı.
+trPİYANO|Tuşlarına basıldığında telleri titreşen çalgı.
+trGİTAR|Çoğunlukla altı telli, saplı çalgı.
+trŞARKI|Sözlerle söylenen müzik parçası.
+trSAHNE|Gösterinin sunulduğu yer.
+trPERDE|Işığı kesmek veya bir alanı örtmek için asılan kumaş.
+trRENK|Işığın gözde oluşturduğu farklı görsel nitelik.
+trFIRÇA|Boyamak veya temizlemek için kullanılan kıllı araç.
+trRESİM|Çizgi ve renklerle oluşturulmuş görüntü.
+trÇİZGİ|Bir noktanın hareketiyle oluşan iz.
+trDÜNYA|Üzerinde yaşadığımız gezegen.
+trYÖRÜNGE|Bir cismin başka bir cisim çevresinde izlediği yol.
+trUYDU|Bir gezegenin çevresinde dolanan cisim.
+trROKET|Püskürttüğü gazın itişiyle yol alan araç.
+trUZAY|Gök cisimlerinin bulunduğu uçsuz bucaksız alan.
+trEVREN|Var olan bütün madde ve uzayın tümü.
+trMETEOR|Atmosfere giren bir gök taşının oluşturduğu ışık izi.
+trIŞIK|Nesneleri görmemizi sağlayan enerji.
+trGÖLGE|Işığın engellendiği yerde oluşan karanlık alan.
+trAYNA|Işığı yansıtarak görüntü oluşturan yüzey.
+trBAHAR|Kış ile yaz arasındaki mevsim.
+trMEVSİM|Yılın iklim özellikleriyle ayrılan bölümü.
+trYAPRAKLI|Üzerinde yaprak bulunan.
+trGÖK|Yeryüzünün üzerinde görülen geniş boşluk.
+trDOLU|Buz taneleri hâlinde düşen yağış.
+trMELTEM|Hafif ve serin esen rüzgâr.
+trHORTUM|Dönerek ilerleyen güçlü hava sütunu.
+trTUFAN|Çok büyük su baskını.
+trÇİY|Serin yüzeylerde biriken küçük su damlaları.
+trDAMLA|Sıvının küçük, yuvarlak parçası.
+trVADİ|İki yamaç arasındaki uzun çukur alan.
+trYAYLA|Yüksekte bulunan geniş düzlük.
+trTEPE|Çevresinden yüksek, dağdan küçük yer biçimi.
+trYAMAÇ|Bir dağın veya tepenin eğimli yanı.
+trPATİKA|Yürümekle oluşmuş dar yol.
+trBİSİKLET|Pedalla hareket eden iki tekerlekli taşıt.
+trTREN|Raylar üzerinde ilerleyen bağlı vagonlar dizisi.
+trTÜNEL|Toprağın veya dağın içinden geçen kapalı yol.
+trDURAK|Yolcu taşıtlarının durup yolcu aldığı yer.
+trBİLET|Bir yolculuk veya etkinlik için giriş belgesi.
+trBALON|Gaz veya havayla şişirilen esnek kılıf.
+trSEPET|Genellikle ince dallardan örülen taşıma kabı.
+trYOLCU|Bir araçla seyahat eden kişi.
+trMOTOR|Enerjiyi harekete dönüştüren makine.
+trÇARK|Bir mil çevresinde dönen mekanik parça.
+trSAAT|Zamanı ölçen araç.
+trPUS|Görüşü azaltan ince sis.
+trŞAFAK|Gün doğmadan önce beliren aydınlık.
+trUFUK|Gökle yerin birleşmiş gibi göründüğü çizgi.
+trGECE|Güneşin batışıyla doğuşu arasındaki süre.
+enRANGER|Someone who looks after a forest or park.
+enSEED|The part of a plant that grows into a new plant.
+enLEAF|A flat part of a plant that captures sunlight.
+enMAPLE|A tree with pointed leaves and winged seeds.
+enACORN|The nut of an oak tree.
+enSPROUT|A new shoot growing from a seed.
+enCHERRY|A small round fruit with one hard stone.
+enALMOND|An edible seed inside a hard shell.
+enWALNUT|A nut with a hard shell and a ridged kernel.
+enHAZEL|A shrub that produces hazelnuts.
+enRABBIT|A small mammal with long ears and powerful hind legs.
+enBADGER|A burrowing mammal with strong claws.
+enOTTER|A swimming mammal with thick fur.
+enPANDA|A black and white bear that eats bamboo.
+enSPARROW|A small bird often found near houses.
+enFALCON|A bird of prey with long pointed wings.
+enSTORK|A tall wading bird with a long bill.
+enHERON|A long-legged bird that hunts in shallow water.
+enROBIN|A small songbird with a reddish breast.
+enFEATHER|One of the light structures covering a bird.
+enMARINA|A harbor for small boats.
+enPIER|A platform extending from the shore over water.
+enPADDLE|A short pole with a flat end for moving a boat.
+enANCHOR|A heavy object that holds a boat in place.
+enRUDDER|A movable blade used to steer a vessel.
+enVESSEL|A craft used to travel on water.
+enCANOE|A narrow boat moved with a paddle.
+enFERRY|A boat carrying people or vehicles across water.
+enSALMON|A fish that swims upstream to spawn.
+enDOLPHIN|A social marine mammal that breathes air.
+enWHALE|A large mammal that lives in the sea.
+enCORAL|A hard structure built by tiny marine animals.
+enPEARL|A smooth gem formed inside certain shellfish.
+enSHELL|A hard outer covering that protects an animal.
+enALGAE|Simple organisms that grow in water and use sunlight.
+enSHORE|Land along the edge of a body of water.
+enFAIRNESS|The quality of treating people justly.
+enPROMISE|A commitment to do something.
+enDELIGHT|A feeling of great pleasure.
+enSMILE|A happy expression made by lifting the corners of the mouth.
+enPUZZLE|A problem or game that takes thought to solve.
+enANSWER|A reply to a question.
+enPENCIL|A writing tool with a solid core.
+enPAPER|Thin material used for writing or drawing.
+enCHAPTER|A section of a book.
+enNOVEL|A long fictional story in prose.
+enFABLE|A short story that teaches a lesson.
+enPOETRY|Writing that uses rhythm and imagery to express ideas.
+enMUSIC|Sounds arranged in rhythm and melody.
+enVIOLIN|A four-stringed instrument played with a bow.
+enRHYTHM|A repeating pattern of beats.
+enPIANO|A keyboard instrument whose hammers strike strings.
+enGUITAR|A stringed instrument played by picking or strumming.
+enMELODY|A sequence of notes forming a tune.
+enSTAGE|A platform where performers appear.
+enCURTAIN|Fabric hung to cover a window or stage.
+enCOLOR|The quality that makes something red, blue or another hue.
+enBRUSH|A tool with bristles used to paint or clean.
+enPICTURE|An image made by drawing, painting or taking a photo.
+enPANEL|A flat section of a surface.
+enEARTH|The planet we live on.
+enORBIT|The path of an object around another body.
+enCOMET|An icy body that may form a tail near the sun.
+enROCKET|A vehicle propelled by gases expelled behind it.
+enSPACE|The vast region beyond Earth's atmosphere.
+enCOSMOS|The universe as an ordered whole.
+enMETEOR|A streak of light caused by debris entering the atmosphere.
+enBEACON|A light or signal that guides travelers.
+enSHADOW|A dark shape cast when something blocks light.
+enMIRROR|A surface that reflects an image.
+enSPRING|The season between winter and summer.
+enSEASON|A part of the year with characteristic weather.
+enAUTUMN|The season between summer and winter.
+enSUMMER|The warmest season of the year.
+enDRIZZLE|Very light rain made of fine drops.
+enGUST|A sudden strong burst of wind.
+enTORNADO|A rapidly rotating column of air touching the ground.
+enFLOOD|Water covering land that is usually dry.
+enMIST|Tiny water droplets hanging in the air.
+enDROPLET|A very small drop of liquid.
+enVALLEY|Low land between hills or mountains.
+enPLATEAU|A broad area of high, flat land.
+enRIDGE|A long narrow crest of high ground.
+enSLOPE|A surface that rises or falls at an angle.
+enPATH|A narrow way for walking.
+enBICYCLE|A two-wheeled vehicle powered by pedals.
+enTRAIN|A line of connected vehicles traveling on rails.
+enTUNNEL|A passage through or under the ground.
+enSTATION|A stop where passengers board a train.
+enTICKET|A document that gives permission to travel or enter.
+enBALLOON|A flexible bag filled with gas or air.
+enBASKET|A container woven from flexible strips.
+enPILOT|A person who flies an aircraft.
+enENGINE|A machine that converts energy into motion.
+enWHEEL|A round object that turns around an axle.
+enCLOCK|A device that shows time.
+enFOGGY|Filled with fog.
+enDAWN|The first light before sunrise.
+enSUNSET|The time when the sun disappears below the horizon.
+enTWILIGHT|Dim light just before sunrise or after sunset.

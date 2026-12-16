@@ -1,0 +1,5866 @@
+{
+  "version": 1,
+  "totalLevels": 50,
+  "gridSize": 7,
+  "featureUnlockLevels": [
+    {
+      "id": "diagonal",
+      "unlockLevel": 2
+    },
+    {
+      "id": "lineBreaker",
+      "unlockLevel": 3
+    },
+    {
+      "id": "bomb",
+      "unlockLevel": 4
+    },
+    {
+      "id": "shield",
+      "unlockLevel": 5
+    },
+    {
+      "id": "chain",
+      "unlockLevel": 11
+    },
+    {
+      "id": "joker",
+      "unlockLevel": 12
+    }
+  ],
+  "boosterUnlockLevels": [
+    {
+      "id": "hint",
+      "unlockLevel": 6
+    },
+    {
+      "id": "hammer",
+      "unlockLevel": 7
+    },
+    {
+      "id": "shuffle",
+      "unlockLevel": 8
+    },
+    {
+      "id": "glove",
+      "unlockLevel": 9
+    },
+    {
+      "id": "rocket",
+      "unlockLevel": 10
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "square_5",
+      "boardMask": [
+        ".......",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 1,
+        "maxRow": 5,
+        "minCol": 1,
+        "maxCol": 5,
+        "rows": 5,
+        "cols": 5
+      },
+      "activeCellCount": 25,
+      "moves": 22,
+      "wordsTr": [
+        "BAL",
+        "KUM"
+      ],
+      "wordsEn": [
+        "CAT",
+        "SUN"
+      ],
+      "lettersTr": [
+        "B",
+        "A",
+        "L",
+        "K",
+        "U",
+        "M",
+        "E",
+        "İ",
+        "I",
+        "R",
+        "N",
+        "T",
+        "S",
+        "O"
+      ],
+      "lettersEn": [
+        "C",
+        "A",
+        "T",
+        "S",
+        "U",
+        "N",
+        "E",
+        "I",
+        "O",
+        "R",
+        "L",
+        "D",
+        "P"
+      ],
+      "starThresholds": [
+        800,
+        1320,
+        1800
+      ],
+      "obstacles": [],
+      "unlockedMechanics": [],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 2,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "cross",
+      "boardMask": [
+        "..###..",
+        "..###..",
+        "#######",
+        "#######",
+        "#######",
+        "..###..",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 33,
+      "moves": 22,
+      "wordsTr": [
+        "GÜL",
+        "KUŞ"
+      ],
+      "wordsEn": [
+        "SKY",
+        "DOG"
+      ],
+      "lettersTr": [
+        "G",
+        "Ü",
+        "L",
+        "K",
+        "U",
+        "Ş",
+        "A",
+        "E",
+        "İ",
+        "I",
+        "N",
+        "M",
+        "T",
+        "S",
+        "R",
+        "O"
+      ],
+      "lettersEn": [
+        "S",
+        "K",
+        "Y",
+        "D",
+        "O",
+        "G",
+        "E",
+        "A",
+        "I",
+        "T",
+        "N",
+        "L",
+        "C",
+        "U",
+        "P"
+      ],
+      "starThresholds": [
+        875,
+        1444,
+        1969
+      ],
+      "obstacles": [],
+      "unlockedMechanics": [
+        "diagonal"
+      ],
+      "newlyUnlockedMechanics": [
+        "diagonal"
+      ],
+      "unlockedBoosters": [],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 3,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "h_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 21,
+      "wordsTr": [
+        "KAPI",
+        "TAŞ"
+      ],
+      "wordsEn": [
+        "GOLD",
+        "SUN"
+      ],
+      "lettersTr": [
+        "K",
+        "A",
+        "P",
+        "I",
+        "T",
+        "Ş",
+        "E",
+        "İ",
+        "N",
+        "M",
+        "S",
+        "D",
+        "R",
+        "U"
+      ],
+      "lettersEn": [
+        "G",
+        "O",
+        "L",
+        "D",
+        "S",
+        "U",
+        "N",
+        "E",
+        "A",
+        "I",
+        "C",
+        "M",
+        "P",
+        "H"
+      ],
+      "starThresholds": [
+        950,
+        1568,
+        2138
+      ],
+      "obstacles": [],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker"
+      ],
+      "newlyUnlockedMechanics": [
+        "lineBreaker"
+      ],
+      "unlockedBoosters": [],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 4,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "diamond",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 25,
+      "moves": 21,
+      "wordsTr": [
+        "ÇİÇEK",
+        "DAL"
+      ],
+      "wordsEn": [
+        "HOUSE",
+        "DOG"
+      ],
+      "lettersTr": [
+        "Ç",
+        "İ",
+        "E",
+        "K",
+        "D",
+        "A",
+        "L",
+        "I",
+        "N",
+        "M",
+        "T",
+        "S",
+        "Y",
+        "U",
+        "O"
+      ],
+      "lettersEn": [
+        "H",
+        "O",
+        "U",
+        "S",
+        "E",
+        "D",
+        "G",
+        "A",
+        "I",
+        "L",
+        "C",
+        "M",
+        "R",
+        "P",
+        "B"
+      ],
+      "starThresholds": [
+        1025,
+        1691,
+        2306
+      ],
+      "obstacles": [],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb"
+      ],
+      "newlyUnlockedMechanics": [
+        "bomb"
+      ],
+      "unlockedBoosters": [],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 5,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "u_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 35,
+      "moves": 20,
+      "wordsTr": [
+        "ELMA",
+        "TOP"
+      ],
+      "wordsEn": [
+        "MOON",
+        "HOME"
+      ],
+      "lettersTr": [
+        "E",
+        "L",
+        "M",
+        "A",
+        "T",
+        "O",
+        "P",
+        "İ",
+        "I",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "Ü",
+        "Ç"
+      ],
+      "lettersEn": [
+        "M",
+        "O",
+        "N",
+        "H",
+        "E",
+        "A",
+        "I",
+        "L",
+        "C",
+        "D",
+        "R",
+        "T",
+        "P",
+        "G"
+      ],
+      "starThresholds": [
+        1100,
+        1815,
+        2475
+      ],
+      "obstacles": [
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [
+        "shield"
+      ],
+      "unlockedBoosters": [],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 6,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "pyramid",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 28,
+      "moves": 20,
+      "wordsTr": [
+        "KASA",
+        "KAR"
+      ],
+      "wordsEn": [
+        "FISH",
+        "SHIP"
+      ],
+      "lettersTr": [
+        "K",
+        "A",
+        "S",
+        "R",
+        "E",
+        "İ",
+        "I",
+        "T",
+        "D",
+        "Y",
+        "B",
+        "Ü",
+        "Ç",
+        "Ş"
+      ],
+      "lettersEn": [
+        "F",
+        "I",
+        "S",
+        "H",
+        "P",
+        "E",
+        "A",
+        "O",
+        "C",
+        "D",
+        "M",
+        "R",
+        "T",
+        "N",
+        "G",
+        "B"
+      ],
+      "starThresholds": [
+        1175,
+        1939,
+        2644
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint"
+      ],
+      "newlyUnlockedBoosters": [
+        "hint"
+      ]
+    },
+    {
+      "id": 7,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "l_shape",
+      "boardMask": [
+        "###....",
+        "###....",
+        "###....",
+        "#######",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 30,
+      "moves": 19,
+      "wordsTr": [
+        "AĞAÇ",
+        "DAĞ"
+      ],
+      "wordsEn": [
+        "BIRD",
+        "WIND"
+      ],
+      "lettersTr": [
+        "A",
+        "Ğ",
+        "Ç",
+        "D",
+        "E",
+        "İ",
+        "I",
+        "S",
+        "Y",
+        "B",
+        "R",
+        "L",
+        "Ş",
+        "Ö"
+      ],
+      "lettersEn": [
+        "B",
+        "I",
+        "R",
+        "D",
+        "W",
+        "N",
+        "E",
+        "A",
+        "O",
+        "M",
+        "T",
+        "S",
+        "Y",
+        "K"
+      ],
+      "starThresholds": [
+        1250,
+        2063,
+        2813
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer"
+      ],
+      "newlyUnlockedBoosters": [
+        "hammer"
+      ]
+    },
+    {
+      "id": 8,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "hourglass",
+      "boardMask": [
+        "#######",
+        ".#####.",
+        ".#####.",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 19,
+      "wordsTr": [
+        "MASA",
+        "KEDİ"
+      ],
+      "wordsEn": [
+        "BOOK",
+        "CAKE"
+      ],
+      "lettersTr": [
+        "M",
+        "A",
+        "S",
+        "K",
+        "E",
+        "D",
+        "İ",
+        "I",
+        "Y",
+        "B",
+        "R",
+        "L",
+        "H",
+        "P"
+      ],
+      "lettersEn": [
+        "B",
+        "O",
+        "K",
+        "C",
+        "A",
+        "E",
+        "I",
+        "M",
+        "R",
+        "T",
+        "N",
+        "S",
+        "L",
+        "V",
+        "Z"
+      ],
+      "starThresholds": [
+        1325,
+        2186,
+        2981
+      ],
+      "obstacles": [
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle"
+      ],
+      "newlyUnlockedBoosters": [
+        "shuffle"
+      ]
+    },
+    {
+      "id": 9,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "compact_5x4",
+      "boardMask": [
+        ".......",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".......",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 1,
+        "maxRow": 4,
+        "minCol": 1,
+        "maxCol": 5,
+        "rows": 4,
+        "cols": 5
+      },
+      "activeCellCount": 20,
+      "moves": 19,
+      "wordsTr": [
+        "DERE",
+        "KÖY"
+      ],
+      "wordsEn": [
+        "RAIN",
+        "WIND"
+      ],
+      "lettersTr": [
+        "D",
+        "E",
+        "R",
+        "K",
+        "Ö",
+        "Y",
+        "A",
+        "İ",
+        "I",
+        "B",
+        "L",
+        "N",
+        "Z",
+        "C"
+      ],
+      "lettersEn": [
+        "R",
+        "A",
+        "I",
+        "N",
+        "W",
+        "D",
+        "E",
+        "O",
+        "T",
+        "S",
+        "L",
+        "C",
+        "X",
+        "U"
+      ],
+      "starThresholds": [
+        1400,
+        2310,
+        3150
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove"
+      ],
+      "newlyUnlockedBoosters": [
+        "glove"
+      ]
+    },
+    {
+      "id": 10,
+      "biomeIndex": 0,
+      "biomeId": "emerald",
+      "boardShape": "square_7",
+      "boardMask": [
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 49,
+      "moves": 18,
+      "wordsTr": [
+        "YUVA",
+        "KALE"
+      ],
+      "wordsEn": [
+        "STAR",
+        "TREE"
+      ],
+      "lettersTr": [
+        "Y",
+        "U",
+        "V",
+        "A",
+        "K",
+        "L",
+        "E",
+        "İ",
+        "I",
+        "B",
+        "R",
+        "N",
+        "M",
+        "F",
+        "S"
+      ],
+      "lettersEn": [
+        "S",
+        "T",
+        "A",
+        "R",
+        "E",
+        "I",
+        "O",
+        "N",
+        "L",
+        "C",
+        "D",
+        "U",
+        "P"
+      ],
+      "starThresholds": [
+        1475,
+        2434,
+        3319
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": [
+        "rocket"
+      ]
+    },
+    {
+      "id": 11,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "hexagon",
+      "boardMask": [
+        "..###..",
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 20,
+      "wordsTr": [
+        "DEVE",
+        "KAYA"
+      ],
+      "wordsEn": [
+        "SAND",
+        "GOLD"
+      ],
+      "lettersTr": [
+        "D",
+        "E",
+        "V",
+        "K",
+        "A",
+        "Y",
+        "İ",
+        "I",
+        "O",
+        "R",
+        "L",
+        "N",
+        "M",
+        "T",
+        "S",
+        "U",
+        "B"
+      ],
+      "lettersEn": [
+        "S",
+        "A",
+        "N",
+        "D",
+        "G",
+        "O",
+        "L",
+        "E",
+        "I",
+        "C",
+        "M",
+        "T",
+        "U",
+        "P",
+        "H",
+        "B"
+      ],
+      "starThresholds": [
+        1550,
+        2558,
+        3488
+      ],
+      "obstacles": [
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain"
+      ],
+      "newlyUnlockedMechanics": [
+        "chain"
+      ],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 12,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "heart",
+      "boardMask": [
+        ".##.##.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 34,
+      "moves": 19,
+      "wordsTr": [
+        "VAHA",
+        "HAVA"
+      ],
+      "wordsEn": [
+        "PALM",
+        "WARM"
+      ],
+      "lettersTr": [
+        "V",
+        "A",
+        "H",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "L",
+        "K",
+        "N",
+        "M",
+        "T",
+        "S",
+        "D",
+        "R",
+        "U",
+        "Y"
+      ],
+      "lettersEn": [
+        "P",
+        "A",
+        "L",
+        "M",
+        "W",
+        "R",
+        "E",
+        "I",
+        "O",
+        "S",
+        "C",
+        "D",
+        "U",
+        "H",
+        "G",
+        "B",
+        "F"
+      ],
+      "starThresholds": [
+        1625,
+        2681,
+        3656
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [
+        "joker"
+      ],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 13,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "arch",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##",
+        "##...##",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 31,
+      "moves": 19,
+      "wordsTr": [
+        "ALTIN",
+        "KUTU"
+      ],
+      "wordsEn": [
+        "DUNE",
+        "HEAT"
+      ],
+      "lettersTr": [
+        "A",
+        "L",
+        "T",
+        "I",
+        "N",
+        "K",
+        "U",
+        "E",
+        "İ",
+        "O",
+        "M",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "Ü"
+      ],
+      "lettersEn": [
+        "D",
+        "U",
+        "N",
+        "E",
+        "H",
+        "A",
+        "T",
+        "I",
+        "O",
+        "L",
+        "C",
+        "M",
+        "R",
+        "P",
+        "G"
+      ],
+      "starThresholds": [
+        1700,
+        2805,
+        3825
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 14,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "h_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 18,
+      "wordsTr": [
+        "GÜNEŞ",
+        "ROTA"
+      ],
+      "wordsEn": [
+        "ROCK",
+        "ROAD"
+      ],
+      "lettersTr": [
+        "G",
+        "Ü",
+        "N",
+        "E",
+        "Ş",
+        "R",
+        "O",
+        "T",
+        "A",
+        "İ",
+        "I",
+        "M",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "Ç",
+        "Ö"
+      ],
+      "lettersEn": [
+        "R",
+        "O",
+        "C",
+        "K",
+        "A",
+        "D",
+        "E",
+        "I",
+        "M",
+        "T",
+        "N",
+        "H",
+        "G",
+        "B",
+        "F",
+        "Y"
+      ],
+      "starThresholds": [
+        1775,
+        2929,
+        3994
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 15,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "diamond",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 25,
+      "moves": 18,
+      "wordsTr": [
+        "ÇADIR",
+        "ATEŞ"
+      ],
+      "wordsEn": [
+        "FIRE",
+        "CAMP"
+      ],
+      "lettersTr": [
+        "Ç",
+        "A",
+        "D",
+        "I",
+        "R",
+        "T",
+        "E",
+        "Ş",
+        "İ",
+        "O",
+        "M",
+        "S",
+        "Y",
+        "B",
+        "Ü",
+        "Ö",
+        "G"
+      ],
+      "lettersEn": [
+        "F",
+        "I",
+        "R",
+        "E",
+        "C",
+        "A",
+        "M",
+        "P",
+        "O",
+        "D",
+        "T",
+        "N",
+        "S",
+        "Y",
+        "W",
+        "K",
+        "V"
+      ],
+      "starThresholds": [
+        1850,
+        3053,
+        4163
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 16,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "u_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 35,
+      "moves": 18,
+      "wordsTr": [
+        "HURMA",
+        "KAVUN"
+      ],
+      "wordsEn": [
+        "OASIS",
+        "PALM"
+      ],
+      "lettersTr": [
+        "H",
+        "U",
+        "R",
+        "M",
+        "A",
+        "K",
+        "V",
+        "N",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "T",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "L",
+        "Ç",
+        "Ş"
+      ],
+      "lettersEn": [
+        "O",
+        "A",
+        "S",
+        "I",
+        "P",
+        "L",
+        "M",
+        "E",
+        "R",
+        "T",
+        "N",
+        "K",
+        "V",
+        "Z",
+        "J"
+      ],
+      "starThresholds": [
+        1925,
+        3176,
+        4331
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 17,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "notched",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 45,
+      "moves": 17,
+      "wordsTr": [
+        "SARAY",
+        "KULE"
+      ],
+      "wordsEn": [
+        "LAMP",
+        "TENT"
+      ],
+      "lettersTr": [
+        "S",
+        "A",
+        "R",
+        "Y",
+        "K",
+        "U",
+        "L",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "D",
+        "B",
+        "G",
+        "H",
+        "P"
+      ],
+      "lettersEn": [
+        "L",
+        "A",
+        "M",
+        "P",
+        "T",
+        "E",
+        "N",
+        "I",
+        "O",
+        "R",
+        "S",
+        "C",
+        "J",
+        "X",
+        "U",
+        "D"
+      ],
+      "starThresholds": [
+        2000,
+        3300,
+        4500
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 18,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "l_shape",
+      "boardMask": [
+        "###....",
+        "###....",
+        "###....",
+        "#######",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 30,
+      "moves": 17,
+      "wordsTr": [
+        "LAMBA",
+        "FENER"
+      ],
+      "wordsEn": [
+        "LIGHT",
+        "FLAME"
+      ],
+      "lettersTr": [
+        "L",
+        "A",
+        "M",
+        "B",
+        "F",
+        "E",
+        "N",
+        "R",
+        "İ",
+        "I",
+        "O",
+        "D",
+        "Y",
+        "K",
+        "V",
+        "Z",
+        "C"
+      ],
+      "lettersEn": [
+        "L",
+        "I",
+        "G",
+        "H",
+        "T",
+        "F",
+        "A",
+        "M",
+        "E",
+        "O",
+        "N",
+        "S",
+        "C",
+        "D",
+        "R",
+        "U",
+        "P"
+      ],
+      "starThresholds": [
+        2075,
+        3424,
+        4669
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 19,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "cross",
+      "boardMask": [
+        "..###..",
+        "..###..",
+        "#######",
+        "#######",
+        "#######",
+        "..###..",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 33,
+      "moves": 17,
+      "wordsTr": [
+        "ASLAN",
+        "TİLKİ"
+      ],
+      "wordsEn": [
+        "LION",
+        "CAMEL"
+      ],
+      "lettersTr": [
+        "A",
+        "S",
+        "L",
+        "N",
+        "T",
+        "İ",
+        "K",
+        "E",
+        "I",
+        "O",
+        "Y",
+        "B",
+        "R",
+        "M",
+        "Ğ",
+        "F"
+      ],
+      "lettersEn": [
+        "L",
+        "I",
+        "O",
+        "N",
+        "C",
+        "A",
+        "M",
+        "E",
+        "S",
+        "D",
+        "T",
+        "U",
+        "P",
+        "H",
+        "G"
+      ],
+      "starThresholds": [
+        2150,
+        3548,
+        4838
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 20,
+      "biomeIndex": 1,
+      "biomeId": "desert",
+      "boardShape": "square_7",
+      "boardMask": [
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 49,
+      "moves": 16,
+      "wordsTr": [
+        "SICAK",
+        "DENİZ"
+      ],
+      "wordsEn": [
+        "COAST",
+        "BEACH"
+      ],
+      "lettersTr": [
+        "S",
+        "I",
+        "C",
+        "A",
+        "K",
+        "D",
+        "E",
+        "N",
+        "İ",
+        "Z",
+        "O",
+        "B",
+        "R",
+        "L",
+        "M",
+        "T",
+        "U",
+        "Y"
+      ],
+      "lettersEn": [
+        "C",
+        "O",
+        "A",
+        "S",
+        "T",
+        "B",
+        "E",
+        "H",
+        "I",
+        "L",
+        "D",
+        "M",
+        "R",
+        "U",
+        "P",
+        "G"
+      ],
+      "starThresholds": [
+        2225,
+        3671,
+        5006
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 21,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "h_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 19,
+      "wordsTr": [
+        "SOĞUK",
+        "BULUT"
+      ],
+      "wordsEn": [
+        "SNOW",
+        "FROST"
+      ],
+      "lettersTr": [
+        "S",
+        "O",
+        "Ğ",
+        "U",
+        "K",
+        "B",
+        "L",
+        "T",
+        "A",
+        "E",
+        "İ",
+        "I",
+        "R",
+        "N",
+        "M",
+        "D",
+        "Y"
+      ],
+      "lettersEn": [
+        "S",
+        "N",
+        "O",
+        "W",
+        "F",
+        "R",
+        "T",
+        "E",
+        "A",
+        "I",
+        "L",
+        "C",
+        "D",
+        "M",
+        "U",
+        "P",
+        "H"
+      ],
+      "starThresholds": [
+        2300,
+        3795,
+        5175
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 22,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "hexagon",
+      "boardMask": [
+        "..###..",
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 18,
+      "wordsTr": [
+        "BUZUL",
+        "ZİRVE"
+      ],
+      "wordsEn": [
+        "PEAK",
+        "CHILL"
+      ],
+      "lettersTr": [
+        "B",
+        "U",
+        "Z",
+        "L",
+        "İ",
+        "R",
+        "V",
+        "E",
+        "A",
+        "I",
+        "O",
+        "K",
+        "N",
+        "M",
+        "T",
+        "S",
+        "D",
+        "Y",
+        "Ü"
+      ],
+      "lettersEn": [
+        "P",
+        "E",
+        "A",
+        "K",
+        "C",
+        "H",
+        "I",
+        "L",
+        "O",
+        "D",
+        "M",
+        "R",
+        "T",
+        "N",
+        "G",
+        "B"
+      ],
+      "starThresholds": [
+        2375,
+        3919,
+        5344
+      ],
+      "obstacles": [
+        {
+          "row": 3,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 23,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "pyramid",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 28,
+      "moves": 18,
+      "wordsTr": [
+        "KAZAK",
+        "ŞAPKA"
+      ],
+      "wordsEn": [
+        "SCARF",
+        "CLOUD"
+      ],
+      "lettersTr": [
+        "K",
+        "A",
+        "Z",
+        "Ş",
+        "P",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "N",
+        "M",
+        "T",
+        "S",
+        "D",
+        "Y",
+        "U",
+        "B"
+      ],
+      "lettersEn": [
+        "S",
+        "C",
+        "A",
+        "R",
+        "F",
+        "L",
+        "O",
+        "U",
+        "D",
+        "E",
+        "I",
+        "M",
+        "T",
+        "N",
+        "B",
+        "Y"
+      ],
+      "starThresholds": [
+        2450,
+        4043,
+        5513
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 24,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "u_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 35,
+      "moves": 18,
+      "wordsTr": [
+        "ORMAN",
+        "GEYİK"
+      ],
+      "wordsEn": [
+        "TRAIL",
+        "LODGE"
+      ],
+      "lettersTr": [
+        "O",
+        "R",
+        "M",
+        "A",
+        "N",
+        "G",
+        "E",
+        "Y",
+        "İ",
+        "K",
+        "I",
+        "T",
+        "S",
+        "D",
+        "B",
+        "Ü",
+        "Ç"
+      ],
+      "lettersEn": [
+        "T",
+        "R",
+        "A",
+        "I",
+        "L",
+        "O",
+        "D",
+        "G",
+        "E",
+        "M",
+        "N",
+        "S",
+        "W",
+        "K",
+        "V",
+        "Z",
+        "J"
+      ],
+      "starThresholds": [
+        2525,
+        4166,
+        5681
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 25,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "heart",
+      "boardMask": [
+        ".##.##.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 34,
+      "moves": 17,
+      "wordsTr": [
+        "KAHVE",
+        "EKMEK"
+      ],
+      "wordsEn": [
+        "BREAD",
+        "CREAM"
+      ],
+      "lettersTr": [
+        "K",
+        "A",
+        "H",
+        "V",
+        "E",
+        "M",
+        "İ",
+        "I",
+        "O",
+        "T",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "R",
+        "Ü",
+        "Ç"
+      ],
+      "lettersEn": [
+        "B",
+        "R",
+        "E",
+        "A",
+        "D",
+        "C",
+        "M",
+        "I",
+        "O",
+        "T",
+        "N",
+        "S",
+        "L",
+        "Z",
+        "J"
+      ],
+      "starThresholds": [
+        2600,
+        4290,
+        5850
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 26,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "l_shape",
+      "boardMask": [
+        "###....",
+        "###....",
+        "###....",
+        "#######",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 30,
+      "moves": 17,
+      "wordsTr": [
+        "NEHİR",
+        "DALGA"
+      ],
+      "wordsEn": [
+        "RIVER",
+        "STORM"
+      ],
+      "lettersTr": [
+        "N",
+        "E",
+        "H",
+        "İ",
+        "R",
+        "D",
+        "A",
+        "L",
+        "G",
+        "I",
+        "O",
+        "T",
+        "S",
+        "Y",
+        "B",
+        "Ö",
+        "P"
+      ],
+      "lettersEn": [
+        "R",
+        "I",
+        "V",
+        "E",
+        "S",
+        "T",
+        "O",
+        "M",
+        "A",
+        "N",
+        "L",
+        "C",
+        "D",
+        "U",
+        "P",
+        "H"
+      ],
+      "starThresholds": [
+        2675,
+        4414,
+        6019
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 27,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "cross",
+      "boardMask": [
+        "..###..",
+        "..###..",
+        "#######",
+        "#######",
+        "#######",
+        "..###..",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 33,
+      "moves": 17,
+      "wordsTr": [
+        "SABAH",
+        "AKŞAM"
+      ],
+      "wordsEn": [
+        "NIGHT",
+        "DREAM"
+      ],
+      "lettersTr": [
+        "S",
+        "A",
+        "B",
+        "H",
+        "K",
+        "Ş",
+        "M",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "D",
+        "Y",
+        "R",
+        "L",
+        "P",
+        "V"
+      ],
+      "lettersEn": [
+        "N",
+        "I",
+        "G",
+        "H",
+        "T",
+        "D",
+        "R",
+        "E",
+        "A",
+        "M",
+        "O",
+        "S",
+        "L",
+        "C",
+        "U",
+        "P",
+        "B"
+      ],
+      "starThresholds": [
+        2750,
+        4538,
+        6188
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 28,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "diamond",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 25,
+      "moves": 16,
+      "wordsTr": [
+        "YILDIZ",
+        "BULUT"
+      ],
+      "wordsEn": [
+        "WINTER",
+        "FROST"
+      ],
+      "lettersTr": [
+        "Y",
+        "I",
+        "L",
+        "D",
+        "Z",
+        "B",
+        "U",
+        "T",
+        "A",
+        "E",
+        "İ",
+        "O",
+        "R",
+        "K",
+        "N",
+        "C",
+        "Ğ"
+      ],
+      "lettersEn": [
+        "W",
+        "I",
+        "N",
+        "T",
+        "E",
+        "R",
+        "F",
+        "O",
+        "S",
+        "A",
+        "L",
+        "C",
+        "D",
+        "M",
+        "U",
+        "P"
+      ],
+      "starThresholds": [
+        2825,
+        4661,
+        6356
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 29,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "arch",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##",
+        "##...##",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 31,
+      "moves": 16,
+      "wordsTr": [
+        "RÜZGAR",
+        "KÖPRÜ"
+      ],
+      "wordsEn": [
+        "BRIDGE",
+        "SNOWY"
+      ],
+      "lettersTr": [
+        "R",
+        "Ü",
+        "Z",
+        "G",
+        "A",
+        "K",
+        "Ö",
+        "P",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "Y",
+        "B",
+        "L",
+        "N",
+        "M",
+        "S",
+        "T"
+      ],
+      "lettersEn": [
+        "B",
+        "R",
+        "I",
+        "D",
+        "G",
+        "E",
+        "S",
+        "N",
+        "O",
+        "W",
+        "Y",
+        "A",
+        "L",
+        "C",
+        "M",
+        "T",
+        "U",
+        "P"
+      ],
+      "starThresholds": [
+        2900,
+        4785,
+        6525
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 30,
+      "biomeIndex": 2,
+      "biomeId": "glacier",
+      "boardShape": "compact_5x4",
+      "boardMask": [
+        ".......",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".......",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 1,
+        "maxRow": 4,
+        "minCol": 1,
+        "maxCol": 5,
+        "rows": 4,
+        "cols": 5
+      },
+      "activeCellCount": 20,
+      "moves": 16,
+      "wordsTr": [
+        "YAĞMUR",
+        "KARTAL"
+      ],
+      "wordsEn": [
+        "SUMMIT",
+        "EAGLE"
+      ],
+      "lettersTr": [
+        "Y",
+        "A",
+        "Ğ",
+        "M",
+        "U",
+        "R",
+        "K",
+        "T",
+        "L",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "B",
+        "N",
+        "S",
+        "D"
+      ],
+      "lettersEn": [
+        "S",
+        "U",
+        "M",
+        "I",
+        "T",
+        "E",
+        "A",
+        "G",
+        "L",
+        "O",
+        "C",
+        "D",
+        "R",
+        "N",
+        "P",
+        "H",
+        "B"
+      ],
+      "starThresholds": [
+        2975,
+        4909,
+        6694
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 31,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "hourglass",
+      "boardMask": [
+        "#######",
+        ".#####.",
+        ".#####.",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 18,
+      "wordsTr": [
+        "ELMAS",
+        "ZÜMRÜT"
+      ],
+      "wordsEn": [
+        "JEWEL",
+        "SHINE"
+      ],
+      "lettersTr": [
+        "E",
+        "L",
+        "M",
+        "A",
+        "S",
+        "Z",
+        "Ü",
+        "R",
+        "T",
+        "İ",
+        "I",
+        "O",
+        "K",
+        "N",
+        "U",
+        "D",
+        "Y"
+      ],
+      "lettersEn": [
+        "J",
+        "E",
+        "W",
+        "L",
+        "S",
+        "H",
+        "I",
+        "N",
+        "A",
+        "O",
+        "D",
+        "M",
+        "R",
+        "T",
+        "G",
+        "B",
+        "F"
+      ],
+      "starThresholds": [
+        3050,
+        5033,
+        6863
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 32,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "notched",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 45,
+      "moves": 18,
+      "wordsTr": [
+        "MAĞARA",
+        "FENER"
+      ],
+      "wordsEn": [
+        "CAVERN",
+        "TORCH"
+      ],
+      "lettersTr": [
+        "M",
+        "A",
+        "Ğ",
+        "R",
+        "F",
+        "E",
+        "N",
+        "İ",
+        "I",
+        "O",
+        "L",
+        "K",
+        "T",
+        "S",
+        "D",
+        "U",
+        "Y",
+        "B"
+      ],
+      "lettersEn": [
+        "C",
+        "A",
+        "V",
+        "E",
+        "R",
+        "N",
+        "T",
+        "O",
+        "H",
+        "I",
+        "M",
+        "S",
+        "L",
+        "Y",
+        "W",
+        "K",
+        "Z",
+        "J"
+      ],
+      "starThresholds": [
+        3125,
+        5156,
+        7031
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 33,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "square_7",
+      "boardMask": [
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 49,
+      "moves": 17,
+      "wordsTr": [
+        "HAZİNE",
+        "SANDIK"
+      ],
+      "wordsEn": [
+        "SILVER",
+        "CHEST"
+      ],
+      "lettersTr": [
+        "H",
+        "A",
+        "Z",
+        "İ",
+        "N",
+        "E",
+        "S",
+        "D",
+        "I",
+        "K",
+        "O",
+        "M",
+        "T",
+        "Y",
+        "B",
+        "Ü",
+        "Ç",
+        "Ş",
+        "Ö"
+      ],
+      "lettersEn": [
+        "S",
+        "I",
+        "L",
+        "V",
+        "E",
+        "R",
+        "C",
+        "H",
+        "T",
+        "A",
+        "O",
+        "N",
+        "Z",
+        "J",
+        "X",
+        "U",
+        "D",
+        "P",
+        "M"
+      ],
+      "starThresholds": [
+        3200,
+        5280,
+        7200
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 34,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "h_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 17,
+      "wordsTr": [
+        "GÜMÜŞ",
+        "PARLAK"
+      ],
+      "wordsEn": [
+        "BRIGHT",
+        "SPARK"
+      ],
+      "lettersTr": [
+        "G",
+        "Ü",
+        "M",
+        "Ş",
+        "P",
+        "A",
+        "R",
+        "L",
+        "K",
+        "E",
+        "İ",
+        "I",
+        "O",
+        "N",
+        "T",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "Ç",
+        "Ö"
+      ],
+      "lettersEn": [
+        "B",
+        "R",
+        "I",
+        "G",
+        "H",
+        "T",
+        "S",
+        "P",
+        "A",
+        "K",
+        "E",
+        "O",
+        "N",
+        "L",
+        "C",
+        "D",
+        "X",
+        "U"
+      ],
+      "starThresholds": [
+        3275,
+        5404,
+        7369
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 35,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "hexagon",
+      "boardMask": [
+        "..###..",
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 17,
+      "wordsTr": [
+        "HİKAYE",
+        "KİTAP"
+      ],
+      "wordsEn": [
+        "LEGEND",
+        "STORY"
+      ],
+      "lettersTr": [
+        "H",
+        "İ",
+        "K",
+        "A",
+        "Y",
+        "E",
+        "T",
+        "P",
+        "I",
+        "O",
+        "M",
+        "S",
+        "D",
+        "B",
+        "R",
+        "Ş",
+        "Ö",
+        "G"
+      ],
+      "lettersEn": [
+        "L",
+        "E",
+        "G",
+        "N",
+        "D",
+        "S",
+        "T",
+        "O",
+        "R",
+        "Y",
+        "A",
+        "I",
+        "C",
+        "M",
+        "U",
+        "P",
+        "H",
+        "B"
+      ],
+      "starThresholds": [
+        3350,
+        5528,
+        7538
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 36,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "pyramid",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 28,
+      "moves": 16,
+      "wordsTr": [
+        "PUSULA",
+        "HARİTA"
+      ],
+      "wordsEn": [
+        "COMPASS",
+        "QUEST"
+      ],
+      "lettersTr": [
+        "P",
+        "U",
+        "S",
+        "L",
+        "A",
+        "H",
+        "R",
+        "İ",
+        "T",
+        "E",
+        "I",
+        "O",
+        "D",
+        "Y",
+        "B",
+        "V",
+        "Z",
+        "C",
+        "Ğ"
+      ],
+      "lettersEn": [
+        "C",
+        "O",
+        "M",
+        "P",
+        "A",
+        "S",
+        "Q",
+        "U",
+        "E",
+        "T",
+        "I",
+        "L",
+        "D",
+        "R",
+        "N",
+        "H",
+        "G",
+        "B",
+        "F"
+      ],
+      "starThresholds": [
+        3425,
+        5651,
+        7706
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 37,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "u_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 35,
+      "moves": 16,
+      "wordsTr": [
+        "KANYON",
+        "ŞELALE"
+      ],
+      "wordsEn": [
+        "CANYON",
+        "STREAM"
+      ],
+      "lettersTr": [
+        "K",
+        "A",
+        "N",
+        "Y",
+        "O",
+        "Ş",
+        "E",
+        "L",
+        "İ",
+        "I",
+        "S",
+        "D",
+        "B",
+        "R",
+        "Z",
+        "C",
+        "Ğ"
+      ],
+      "lettersEn": [
+        "C",
+        "A",
+        "N",
+        "Y",
+        "O",
+        "S",
+        "T",
+        "R",
+        "E",
+        "M",
+        "I",
+        "L",
+        "D",
+        "U",
+        "P",
+        "H",
+        "G"
+      ],
+      "starThresholds": [
+        3500,
+        5775,
+        7875
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 38,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "heart",
+      "boardMask": [
+        ".##.##.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 34,
+      "moves": 16,
+      "wordsTr": [
+        "KRİSTAL",
+        "ELMAS"
+      ],
+      "wordsEn": [
+        "CRYSTAL",
+        "CROWN"
+      ],
+      "lettersTr": [
+        "K",
+        "R",
+        "İ",
+        "S",
+        "T",
+        "A",
+        "L",
+        "E",
+        "M",
+        "I",
+        "O",
+        "D",
+        "Y",
+        "B",
+        "N",
+        "F",
+        "U",
+        "Ü"
+      ],
+      "lettersEn": [
+        "C",
+        "R",
+        "Y",
+        "S",
+        "T",
+        "A",
+        "L",
+        "O",
+        "W",
+        "N",
+        "E",
+        "I",
+        "D",
+        "M",
+        "P",
+        "H",
+        "G",
+        "B"
+      ],
+      "starThresholds": [
+        3575,
+        5899,
+        8044
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 39,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "l_shape",
+      "boardMask": [
+        "###....",
+        "###....",
+        "###....",
+        "#######",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 30,
+      "moves": 15,
+      "wordsTr": [
+        "SÜRPRİZ",
+        "HEDİYE"
+      ],
+      "wordsEn": [
+        "MYSTERY",
+        "MAGIC"
+      ],
+      "lettersTr": [
+        "S",
+        "Ü",
+        "R",
+        "P",
+        "İ",
+        "Z",
+        "H",
+        "E",
+        "D",
+        "Y",
+        "A",
+        "I",
+        "O",
+        "B",
+        "L",
+        "K",
+        "N",
+        "M",
+        "T",
+        "U"
+      ],
+      "lettersEn": [
+        "M",
+        "Y",
+        "S",
+        "T",
+        "E",
+        "R",
+        "A",
+        "G",
+        "I",
+        "C",
+        "O",
+        "D",
+        "N",
+        "H",
+        "B",
+        "F",
+        "W",
+        "K",
+        "V"
+      ],
+      "starThresholds": [
+        3650,
+        6023,
+        8213
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 40,
+      "biomeIndex": 3,
+      "biomeId": "crystal",
+      "boardShape": "cross",
+      "boardMask": [
+        "..###..",
+        "..###..",
+        "#######",
+        "#######",
+        "#######",
+        "..###..",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 33,
+      "moves": 15,
+      "wordsTr": [
+        "MACERA",
+        "HAZİNE"
+      ],
+      "wordsEn": [
+        "DIAMOND",
+        "WONDER"
+      ],
+      "lettersTr": [
+        "M",
+        "A",
+        "C",
+        "E",
+        "R",
+        "H",
+        "Z",
+        "İ",
+        "N",
+        "I",
+        "O",
+        "B",
+        "L",
+        "K",
+        "T",
+        "S",
+        "U"
+      ],
+      "lettersEn": [
+        "D",
+        "I",
+        "A",
+        "M",
+        "O",
+        "N",
+        "W",
+        "E",
+        "R",
+        "T",
+        "S",
+        "L",
+        "F",
+        "Y",
+        "K",
+        "V",
+        "Z"
+      ],
+      "starThresholds": [
+        3725,
+        6146,
+        8381
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 41,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "diamond",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        "#######",
+        ".#####.",
+        "..###..",
+        "...#..."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 25,
+      "moves": 17,
+      "wordsTr": [
+        "GÖKYÜZÜ",
+        "YILDIZ"
+      ],
+      "wordsEn": [
+        "SKYWARD",
+        "CLOUD"
+      ],
+      "lettersTr": [
+        "G",
+        "Ö",
+        "K",
+        "Y",
+        "Ü",
+        "Z",
+        "I",
+        "L",
+        "D",
+        "A",
+        "E",
+        "İ",
+        "O",
+        "R",
+        "N",
+        "M",
+        "T",
+        "S",
+        "U",
+        "B"
+      ],
+      "lettersEn": [
+        "S",
+        "K",
+        "Y",
+        "W",
+        "A",
+        "R",
+        "D",
+        "C",
+        "L",
+        "O",
+        "U",
+        "E",
+        "I",
+        "T",
+        "N",
+        "V",
+        "Z",
+        "J"
+      ],
+      "starThresholds": [
+        3800,
+        6270,
+        8550
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 42,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "arch",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##",
+        "##...##",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 31,
+      "moves": 17,
+      "wordsTr": [
+        "PERVANE",
+        "YELKEN"
+      ],
+      "wordsEn": [
+        "AIRSHIP",
+        "ISLAND"
+      ],
+      "lettersTr": [
+        "P",
+        "E",
+        "R",
+        "V",
+        "A",
+        "N",
+        "Y",
+        "L",
+        "K",
+        "İ",
+        "I",
+        "O",
+        "M",
+        "T",
+        "S",
+        "D",
+        "B",
+        "Ü",
+        "Ç"
+      ],
+      "lettersEn": [
+        "A",
+        "I",
+        "R",
+        "S",
+        "H",
+        "P",
+        "L",
+        "N",
+        "D",
+        "E",
+        "O",
+        "T",
+        "C",
+        "J",
+        "X",
+        "U",
+        "M",
+        "G",
+        "B"
+      ],
+      "starThresholds": [
+        3875,
+        6394,
+        8719
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 43,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "compact_5x4",
+      "boardMask": [
+        ".......",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".#####.",
+        ".......",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 1,
+        "maxRow": 4,
+        "minCol": 1,
+        "maxCol": 5,
+        "rows": 4,
+        "cols": 5
+      },
+      "activeCellCount": 20,
+      "moves": 16,
+      "wordsTr": [
+        "GEZEGEN",
+        "KAPTAN"
+      ],
+      "wordsEn": [
+        "CAPTAIN",
+        "PLANET"
+      ],
+      "lettersTr": [
+        "G",
+        "E",
+        "Z",
+        "N",
+        "K",
+        "A",
+        "P",
+        "T",
+        "İ",
+        "I",
+        "O",
+        "M",
+        "S",
+        "D",
+        "Y",
+        "B",
+        "Ü"
+      ],
+      "lettersEn": [
+        "C",
+        "A",
+        "P",
+        "T",
+        "I",
+        "N",
+        "L",
+        "E",
+        "O",
+        "S",
+        "D",
+        "M",
+        "R",
+        "U",
+        "H",
+        "G",
+        "B"
+      ],
+      "starThresholds": [
+        3950,
+        6518,
+        8888
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 44,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "hourglass",
+      "boardMask": [
+        "#######",
+        ".#####.",
+        ".#####.",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 16,
+      "wordsTr": [
+        "OKYANUS",
+        "RÜZGAR"
+      ],
+      "wordsEn": [
+        "HORIZON",
+        "BREEZE"
+      ],
+      "lettersTr": [
+        "O",
+        "K",
+        "Y",
+        "A",
+        "N",
+        "U",
+        "S",
+        "R",
+        "Ü",
+        "Z",
+        "G",
+        "E",
+        "İ",
+        "I",
+        "M",
+        "T",
+        "D",
+        "B",
+        "Ç",
+        "Ş"
+      ],
+      "lettersEn": [
+        "H",
+        "O",
+        "R",
+        "I",
+        "Z",
+        "N",
+        "B",
+        "E",
+        "A",
+        "S",
+        "L",
+        "C",
+        "D",
+        "M",
+        "T",
+        "U",
+        "P",
+        "G"
+      ],
+      "starThresholds": [
+        4025,
+        6641,
+        9056
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 45,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "notched",
+      "boardMask": [
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 45,
+      "moves": 16,
+      "wordsTr": [
+        "KELEBEK",
+        "PAPATYA"
+      ],
+      "wordsEn": [
+        "RAINBOW",
+        "MEADOW"
+      ],
+      "lettersTr": [
+        "K",
+        "E",
+        "L",
+        "B",
+        "P",
+        "A",
+        "T",
+        "Y",
+        "İ",
+        "I",
+        "O",
+        "M",
+        "S",
+        "D",
+        "R",
+        "G",
+        "H",
+        "V",
+        "Z"
+      ],
+      "lettersEn": [
+        "R",
+        "A",
+        "I",
+        "N",
+        "B",
+        "O",
+        "W",
+        "M",
+        "E",
+        "D",
+        "L",
+        "C",
+        "T",
+        "S",
+        "U",
+        "P",
+        "H",
+        "G",
+        "F"
+      ],
+      "starThresholds": [
+        4100,
+        6765,
+        9225
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 46,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "square_7",
+      "boardMask": [
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######",
+        "#######"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 49,
+      "moves": 15,
+      "wordsTr": [
+        "ARKADAŞ",
+        "DOSTLUK"
+      ],
+      "wordsEn": [
+        "COURAGE",
+        "FRIEND"
+      ],
+      "lettersTr": [
+        "A",
+        "R",
+        "K",
+        "D",
+        "Ş",
+        "O",
+        "S",
+        "T",
+        "L",
+        "U",
+        "E",
+        "İ",
+        "I",
+        "Y",
+        "B",
+        "V",
+        "Z"
+      ],
+      "lettersEn": [
+        "C",
+        "O",
+        "U",
+        "R",
+        "A",
+        "G",
+        "E",
+        "F",
+        "I",
+        "N",
+        "D",
+        "M",
+        "T",
+        "P",
+        "H",
+        "B",
+        "Y"
+      ],
+      "starThresholds": [
+        4175,
+        6889,
+        9394
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 47,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "h_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        "#######",
+        "##...##",
+        "##...##"
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 15,
+      "wordsTr": [
+        "HEYECAN",
+        "CESARET"
+      ],
+      "wordsEn": [
+        "JOURNEY",
+        "VOYAGE"
+      ],
+      "lettersTr": [
+        "H",
+        "E",
+        "Y",
+        "C",
+        "A",
+        "N",
+        "S",
+        "R",
+        "T",
+        "İ",
+        "I",
+        "O",
+        "D",
+        "B",
+        "L",
+        "K",
+        "Ğ",
+        "F"
+      ],
+      "lettersEn": [
+        "J",
+        "O",
+        "U",
+        "R",
+        "N",
+        "E",
+        "Y",
+        "V",
+        "A",
+        "G",
+        "I",
+        "D",
+        "M",
+        "T",
+        "S",
+        "H",
+        "B",
+        "F"
+      ],
+      "starThresholds": [
+        4250,
+        7013,
+        9563
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 48,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "hexagon",
+      "boardMask": [
+        "..###..",
+        ".#####.",
+        "#######",
+        "#######",
+        "#######",
+        ".#####.",
+        "..###.."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 37,
+      "moves": 15,
+      "wordsTr": [
+        "FIRTINA",
+        "ŞİMŞEK"
+      ],
+      "wordsEn": [
+        "THUNDER",
+        "GALAXY"
+      ],
+      "lettersTr": [
+        "F",
+        "I",
+        "R",
+        "T",
+        "N",
+        "A",
+        "Ş",
+        "İ",
+        "M",
+        "E",
+        "K",
+        "O",
+        "D",
+        "Y",
+        "B",
+        "L",
+        "S",
+        "U",
+        "Ü"
+      ],
+      "lettersEn": [
+        "T",
+        "H",
+        "U",
+        "N",
+        "D",
+        "E",
+        "R",
+        "G",
+        "A",
+        "L",
+        "X",
+        "Y",
+        "I",
+        "O",
+        "M",
+        "S",
+        "B",
+        "F",
+        "W"
+      ],
+      "starThresholds": [
+        4325,
+        7136,
+        9731
+      ],
+      "obstacles": [
+        {
+          "row": 2,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "type": "chain"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 49,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "pyramid",
+      "boardMask": [
+        "...#...",
+        "..###..",
+        ".#####.",
+        ".#####.",
+        "#######",
+        "#######",
+        "......."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 5,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 6,
+        "cols": 7
+      },
+      "activeCellCount": 28,
+      "moves": 15,
+      "wordsTr": [
+        "PENCERE",
+        "MANZARA"
+      ],
+      "wordsEn": [
+        "SUNRISE",
+        "HARBOR"
+      ],
+      "lettersTr": [
+        "P",
+        "E",
+        "N",
+        "C",
+        "R",
+        "M",
+        "A",
+        "Z",
+        "İ",
+        "I",
+        "O",
+        "Y",
+        "B",
+        "L",
+        "K",
+        "S",
+        "T"
+      ],
+      "lettersEn": [
+        "S",
+        "U",
+        "N",
+        "R",
+        "I",
+        "E",
+        "H",
+        "A",
+        "B",
+        "O",
+        "T",
+        "L",
+        "C",
+        "W",
+        "K",
+        "V",
+        "Z"
+      ],
+      "starThresholds": [
+        4400,
+        7260,
+        9900
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "type": "shield"
+        },
+        {
+          "row": 5,
+          "col": 4,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    },
+    {
+      "id": 50,
+      "biomeIndex": 4,
+      "biomeId": "sky",
+      "boardShape": "u_shape",
+      "boardMask": [
+        "##...##",
+        "##...##",
+        "##...##",
+        "##...##",
+        "#######",
+        "#######",
+        ".#####."
+      ],
+      "boardBounds": {
+        "minRow": 0,
+        "maxRow": 6,
+        "minCol": 0,
+        "maxCol": 6,
+        "rows": 7,
+        "cols": 7
+      },
+      "activeCellCount": 35,
+      "moves": 16,
+      "wordsTr": [
+        "YOLCULUK",
+        "GÖKYÜZÜ"
+      ],
+      "wordsEn": [
+        "TREASURE",
+        "STARWAY"
+      ],
+      "lettersTr": [
+        "Y",
+        "O",
+        "L",
+        "C",
+        "U",
+        "K",
+        "G",
+        "Ö",
+        "Ü",
+        "Z",
+        "A",
+        "E",
+        "İ",
+        "I",
+        "B",
+        "R",
+        "N",
+        "M",
+        "T",
+        "S",
+        "D"
+      ],
+      "lettersEn": [
+        "T",
+        "R",
+        "E",
+        "A",
+        "S",
+        "U",
+        "W",
+        "Y",
+        "I",
+        "O",
+        "N",
+        "L",
+        "C",
+        "D",
+        "Z",
+        "J",
+        "X",
+        "P"
+      ],
+      "starThresholds": [
+        4475,
+        7384,
+        10069
+      ],
+      "obstacles": [
+        {
+          "row": 1,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "type": "shield"
+        },
+        {
+          "row": 3,
+          "col": 5,
+          "type": "shield"
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "type": "chain"
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "type": "chain"
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "type": "shield"
+        }
+      ],
+      "unlockedMechanics": [
+        "diagonal",
+        "lineBreaker",
+        "bomb",
+        "shield",
+        "chain",
+        "joker"
+      ],
+      "newlyUnlockedMechanics": [],
+      "unlockedBoosters": [
+        "hint",
+        "hammer",
+        "shuffle",
+        "glove",
+        "rocket"
+      ],
+      "newlyUnlockedBoosters": []
+    }
+  ]
+}

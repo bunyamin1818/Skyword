@@ -1,0 +1,33 @@
+BAL tr errors=0 levels=50 tries=50 fail=0 max=1 stars=150 perfect=50 words=253 unique=93 gold=11685 gems=165 dew=274 chests=11
+BAL tr errors=0 levels=100 tries=100 fail=0 max=1 stars=300 perfect=100 words=651 unique=193 gold=26005 gems=352 dew=524 chests=23
+BAL tr errors=20 levels=50 tries=50 fail=0 max=1 stars=149 perfect=49 words=278 unique=93 gold=11540 gems=165 dew=273 chests=11
+BAL tr errors=20 levels=100 tries=100 fail=0 max=1 stars=296 perfect=96 words=730 unique=193 gold=25795 gems=352 dew=520 chests=23
+BAL tr errors=40 levels=50 tries=50 fail=0 max=1 stars=146 perfect=46 words=286 unique=93 gold=11515 gems=165 dew=270 chests=11
+BAL tr errors=40 levels=100 tries=100 fail=0 max=1 stars=252 perfect=70 words=698 unique=193 gold=24745 gems=325 dew=476 chests=20
+BAL en errors=0 levels=50 tries=50 fail=0 max=1 stars=150 perfect=50 words=263 unique=93 gold=11465 gems=165 dew=274 chests=11
+BAL en errors=0 levels=100 tries=100 fail=0 max=1 stars=300 perfect=100 words=662 unique=193 gold=25745 gems=352 dew=524 chests=23
+BAL en errors=20 levels=50 tries=50 fail=0 max=1 stars=149 perfect=49 words=289 unique=93 gold=11330 gems=165 dew=273 chests=11
+BAL en errors=20 levels=100 tries=100 fail=0 max=1 stars=295 perfect=95 words=733 unique=193 gold=25540 gems=352 dew=519 chests=23
+BAL en errors=40 levels=50 tries=50 fail=0 max=1 stars=147 perfect=47 words=294 unique=93 gold=11230 gems=165 dew=271 chests=11
+BAL en errors=40 levels=100 tries=101 fail=1 max=2 stars=264 perfect=75 words=725 unique=193 gold=24790 gems=325 dew=488 chests=20
+CHEST box=-1 samples=20000 eggs=93 items=40051 diamonds=200076
+CHEST box=0 samples=20000 eggs=386 items=49922 diamonds=0
+CHEST box=1 samples=20000 eggs=970 items=99922 diamonds=0
+CHEST box=2 samples=20000 eggs=1961 items=189834 diamonds=0
+PASS move multiplier, stalling, legacy scores, tie breaks and record reload
+PASS shop boundaries, replay payouts, third star, save recovery, review fixtures
+SPEND stars=1 gold=14200 packs=14 spent=13350 left=850
+SPEND stars=2 gold=16700 packs=17 spent=16350 left=350
+SPEND stars=3 gold=19200 packs=19 spent=18300 left=900
+PASS 100 fresh second-lap objectives in each language
+PASS 1.9 and 2.0 saves, six lots, no retroactive prizes
+PASS weighted eggs across 32 collections
+PASS island gate, first gift, odds, shells, all chests, no duplicates, legacy eggs
+PASS 7 site perks, 6 pet powers, race isolation, timed construction, offline and rush
+PASS 150 pet boards, rank scaling, refill, island timers and removed rewards
+PASS timed eggs, paid skips, paused timers, pet powers, target checks and recharge
+PASS empty start, manual build, distinct word incubation, nest gates, 6 eggs and portraits
+PASS island, 12 skies, both languages, unique rewards, 3 stages, eggs and lots
+PASS 1860 boards, 15600 moves, 89119 new tiles, tr, albums, quests, scores and currency
+PASS 1860 boards, 15530 moves, 88600 new tiles, en, albums, quests, scores and currency
+PASS Real victory
